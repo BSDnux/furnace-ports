@@ -37,11 +37,13 @@ for other operating systems, you may [build the source](#developer-info).
     - YM2608 (OPNA) used in PC-98
     - YM2610 (OPNB) used in Neo Geo
     - YM2610B (OPNB2)
-    - YM2612 (OPN2) used in Sega Genesis and FM Towns
+    - YM2612 (OPN2) used in Sega Genesis/Mega Drive and FM Towns
     - YM3526 (OPL) used in C64 Sound Expander
     - YM3812 (OPL2)
     - YMF262 (OPL3) with full 4-op support!
+    - YMF271 (OPX) 
     - YMF278 (OPL4) including sample channels
+    - YMF292 (SCSP) used in Sega Saturn
     - Y8950 (OPL with ADPCM)
   - ESS ESFM (like OPL3 but with more features)
   - square wave chips:
@@ -58,19 +60,32 @@ for other operating systems, you may [build the source](#developer-info).
     - SegaPCM - all 16 channels
     - Capcom QSound
     - BSMT2000
+    - Yamaha AICA used in Sega Dreamcast
+    - Yamaha YMF271 (OPX) - 12 PCM channels
+    - Yamaha YMF292 (SCSP) used in Sega Saturn
     - Yamaha YMZ280B (PCMD8)
     - Ricoh RF5C68 used in Sega CD and FM Towns
+    - Ricoh RF5C400
     - OKI MSM6258 and MSM6295
     - Konami K007232
     - Konami K053260
     - Konami K054539
     - Irem GA20
+    - Imagetek I5000
     - Ensoniq ES5504
     - Ensoniq ES5505
     - Ensoniq ES5506
     - Namco C140
     - Namco C219
     - Namco C352
+    - Akai L4003 used in MPC60
+    - Akai L6009 used in S1000/S1100
+    - Akai L7A1045 L6028 DSP-A used in MPC3000 and Hyper NeoGeo 64
+    - AdMOS QS1000
+    - Magic Eyes VRender0
+    - Samsung KS0164
+    - Sony PlayStation SPU (CXD2922Q)
+    - Sony PlayStation 2 SPU2 (CXD2942R)
     - Zoom ZSG-2
   - wavetable chips:
     - HuC6280 used in PC Engine
