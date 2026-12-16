@@ -403,6 +403,7 @@ enum FurnaceGUIColors {
   GUI_COLOR_CHANNEL_WAVE,
   GUI_COLOR_CHANNEL_PCM,
   GUI_COLOR_CHANNEL_OP,
+  GUI_COLOR_CHANNEL_TIMER,
   GUI_COLOR_CHANNEL_MUTED,
 
   GUI_COLOR_PATTERN_BG,
@@ -2532,7 +2533,7 @@ class FurnaceGUI {
 
   int purgeYear, purgeMonth, purgeDay;
 
-  bool patExtraButtons, patChannelNames, patChannelPairs;
+  bool patExtraButtons, patChannelNames, patChannelPairs, patGlobalRegs;
   unsigned char patChannelHints;
 
   bool newSongFirstFrame, paletteFirstFrame, oldRowChanged;
@@ -2581,7 +2582,7 @@ class FurnaceGUI {
   std::atomic<FurnaceGUIWindows> curWindowThreadSafe;
   std::atomic<bool> failedNoteOn;
   float peak[DIV_MAX_OUTPUTS];
-  float patChanX[DIV_MAX_CHANS+1];
+  float* patChanX;
   float patChanSlideY[DIV_MAX_CHANS+1];
   float patLineHeight;
   float lastPatternWidth, longThreshold;
@@ -2714,6 +2715,8 @@ class FurnaceGUI {
   int macroOffX, macroOffY;
   float macroScaleX, macroScaleY;
   int macroRandMin, macroRandMax;
+  
+  int pendingMacroAdjBottom, pendingMacroAdjTop;
 
   ImVec2 macroLoopDragStart;
   ImVec2 macroLoopDragAreaSize;
@@ -3438,6 +3441,7 @@ class FurnaceGUI {
   void doExpand(int multiplier, const SelectionPoint& sStart, const SelectionPoint& sEnd);
   void doCollapseSong(int divider);
   void doExpandSong(int multiplier);
+  void doCollapseChannel(int ch);
   void doAbsorbInstrument();
   void doUndo();
   void doRedo();
